@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metodika | Výdavky mesta Bratislava</title>
+<meta name="description" content="Za čo a komu platí mesto Bratislava. Faktúry a objednávky od roku 2011 a zmluvy od júla 2022 na jednom mieste.">
+<link rel="icon" href="../static/logo/favicon.svg">
+<link rel="preload" href="../static/fonts/red-hat-text-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../static/samosprava.css?v=1798201243-b9b7120e">
+<link rel="stylesheet" href="../static/style.css?v=1798201243-b9b7120e">
+<script src="../static/theme.js?v=1798201243-b9b7120e"></script>
+</head>
+<body>
+<a class="skip" href="#obsah">Preskočiť na obsah</a>
+<header class="site-head">
+  <div class="wrap"><img src="../static/logo/logo.svg" alt=""><b><a href="https://samosprava-v-datach.github.io/">Samospráva v dátach</a></b><a class="name" href="../">Výdavky mesta Bratislava</a><small>neoficiálny projekt</small><a class="src" href="../metodika/#zdroje">Odkiaľ sú údaje</a></div>
+  <nav class="site-nav" aria-label="Hlavná navigácia">
+      <a href="../">Prehľad</a>
+      <a href="../dodavatelia/">Dodávatelia</a>
+      <a href="../hladat/">Hľadať</a>
+      <a href="../metodika/" aria-current="page">Metodika</a>
+  </nav>
+</header>
+<main id="obsah" class="wrap">
+<article class="text">
+<h1>Metodika</h1>
+<h2>Čo tu nájdete</h2>
+<p>Zmluvy, objednávky a faktúry, v ktorých je zmluvnou stranou Hlavné mesto SR Bratislava (IČO 00603481), teda magistrát. Mestské časti, mestské organizácie a firmy tu nemajú vlastné záznamy. Zobrazia sa len vtedy, keď s nimi magistrát uzavrel zmluvu alebo im platil.</p>
+
+<h2 id="zdroje">Zdroje a posledná aktualizácia</h2>
+<table>
+  <thead><tr><th>Zdroj</th><th class="num">Záznamy</th><th>Aktualizované</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://data.bratislava.sk/maps/7f719a610a7b401fac526b15d0682534">Faktúry od roku 2011</a></td><td class="num">152 716</td><td>25. 12. 2026</td></tr>
+    <tr><td><a href="https://data.bratislava.sk/maps/e3a9501c0fb64dbf9ff6de81847e3b9a">Objednávky od roku 2011</a></td><td class="num">66 386</td><td>25. 12. 2026</td></tr>
+    <tr><td><a href="https://data.bratislava.sk/maps/dec22cd06721435d81161b9067556c3a">Zmluvy od júla 2022</a></td><td class="num">13 477</td><td>25. 12. 2026</td></tr>
+    <tr><td><a href="https://www.registeruz.sk/">Register účtovných závierok: právne formy</a></td><td class="num">5 913</td><td>25. 12. 2026</td></tr>
+  </tbody>
+</table>
+<p>Zdroj údajov: Mesto Bratislava - <a href="https://data.bratislava.sk/">https://data.bratislava.sk</a>. Údaje majú licenciu <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.sk">CC BY-NC 4.0</a>. Platí aj pre súbory CSV a JSON z tejto stránky: môžete ich šíriť a upravovať len na nekomerčné účely a musíte uviesť mesto ako zdroj, odkaz na licenciu a to, že údaje boli upravené. Zjednotili sme formát, vynechali opakované zmluvy, odhadli témy a smer platby a skryli údaje o súkromných osobách. Mesto poskytuje údaje bez záruky a za túto stránku nezodpovedá.</p>
+
+<h2 id="chyba">Čo v údajoch chýba</h2>
+<ul>
+  <li><strong>Verejná doprava.</strong> Dopravnému podniku mesto prispieva na prevádzku MHD podľa <a href="../hladat/?typ=zmluva&amp;ico=00492736&amp;zoradit=suma">zmluvy o službách vo verejnom záujme</a>. Medzi faktúrami tieto platby takmer nie sú, preto ich nevidno ani v obrázku so 100 €. Téma Električky, trolejbusy a MHD ukazuje najmä stavbu tratí.</li>
+  <li>Vo faktúrach nie sú ani mzdy, dotácie, splátky úverov a príspevky mestským organizáciám. Súčet faktúr preto nie je rozpočet mesta.</li>
+  <li>Zmluvy spred júla 2022 nemáme, lebo ich mesto v tomto súbore nezverejňuje.</li>
+  <li>5 156 z 13 477 zmlúv nemá uvedenú sumu. Mesto pri nich uvádza nulu, my píšeme „neuvedená“.</li>
+  <li>Faktúry neuvádzajú číslo objednávky, preto ich s objednávkami nespájame.</li>
+  <li>Pri faktúrach v cudzej mene sumu nezobrazujeme. Je ich asi sto a sú malé.</li>
+</ul>
+<h3>Počet zmlúv podľa roku zverejnenia</h3>
+<ul class="bars"><li><span class="label">2022</span><span class="track"><span class="bar" style="--size:51.6%"></span></span><span class="value">1 634</span></li><li><span class="label">2023</span><span class="track"><span class="bar" style="--size:85.7%"></span></span><span class="value">2 714</span></li><li><span class="label">2024</span><span class="track"><span class="bar" style="--size:100.0%"></span></span><span class="value">3 167</span></li><li><span class="label">2025</span><span class="track"><span class="bar" style="--size:97.0%"></span></span><span class="value">3 073</span></li><li><span class="label">2026</span><span class="track"><span class="bar" style="--size:91.2%"></span></span><span class="value">2 889</span></li></ul>
+
+<h2>Ako čítať sumy</h2>
+<ul>
+  <li>Sumy zmlúv, objednávok a faktúr nikdy nespájame, lebo môžu opisovať tie isté peniaze.</li>
+  <li>Sumy uvádza mesto s DPH. Záporné faktúry sú dobropisy a znižujú súčet.</li>
+  <li><strong>Dodatky k zmluvám do súčtov nepočítame.</strong> Často opakujú celú sumu pôvodnej zmluvy, takže by sa tie isté peniaze zarátali viackrát. Ak dodatok sumu zvýšil, súčet zmlúv je nižší než skutočnosť.</li>
+  <li>Rámcová zmluva uvádza najvyššiu možnú sumu. Mesto z nej nemusí minúť všetko.</li>
+  <li>Či zmluva je výdavok alebo príjem, určujeme podľa toho, či je mesto odberateľ alebo dodávateľ. Výnimky odhadujeme z predmetu: pri záložnom práve, výpožičke, bezodplatnom prevode a ukončení zmluvy nikto neplatí. Pri spolupráci s developermi, budúcich a zámenných zmluvách smer určiť nevieme. Týka sa to 703 zmlúv a do výdavkov ich nepočítame.</li>
+</ul>
+
+<h2 id="temy">Ako určujeme témy</h2>
+<p>Mesto pri faktúrach neuvádza, do ktorej oblasti patria. Tému preto odhadujeme automaticky podľa slov v predmete, napríklad „údržba zelene“ patrí do témy Zeleň, parky a ihriská. Každá faktúra má jednu tému. Oprava električkovej trate patrí k doprave, rekonštrukcia umeleckej školy k školám.</p>
+<p>Keď predmet nič nehovorí („služby“) alebo je príliš všeobecný („stavebné práce“), rozhodne pri niektorých dodávateľoch to, čo pre mesto robia hlavne. OLO patrí k odpadu, Technické siete Bratislava k osvetleniu, ALDESA a Metrostav k stavbe električkových tratí, A.I.I. Technické služby, HOCHTIEF a STRABAG k cestám. Celý zoznam je v <a href="https://github.com/samosprava-v-datach/bratislava-crzp/blob/main/src/bratislava/topics.py">kóde</a>.</p>
+<p>Tému má 97 % fakturovanej sumy. Zvyšok je v skupine Nezaradené. Odhad sa môže mýliť, preto ho berte ako orientačný a pri konkrétnej faktúre si prečítajte jej predmet.</p>
+<ul><li><strong>Električky, trolejbusy a MHD</strong>: Stavba a opravy tratí, zastávky a verejná doprava</li><li><strong>Odpad a čistota</strong>: Zvoz odpadu, zberné dvory a čistenie ulíc</li><li><strong>Verejné osvetlenie</strong>: Lampy, ich údržba, elektrina a slávnostné osvetlenie</li><li><strong>Cesty, mosty a parkovanie</strong>: Opravy ciest a chodníkov, mosty, zimná údržba, značenie, cyklotrasy a parkovanie</li><li><strong>Zeleň, parky a ihriská</strong>: Kosenie, stromy, výsadba, parky a detské ihriská</li><li><strong>Energie a voda</strong>: Elektrina, teplo, plyn a voda v budovách mesta</li><li><strong>Počítače a digitálne služby</strong>: Informačné systémy, softvér, internet a telefóny</li><li><strong>Sociálna pomoc, školy a bývanie</strong>: Pomoc ľuďom, ubytovne, nájomné byty, deti a základné umelecké školy</li><li><strong>Kultúra, šport a informovanie</strong>: Podujatia, športoviská, inzercia, vydávanie novín a cestovný ruch</li><li><strong>Stavby, pozemky a projekty</strong>: Námestia, budovy, pamiatky, kúpa pozemkov a projektová dokumentácia</li><li><strong>Správa budov a majetku</strong>: Údržba, opravy, revízie, upratovanie, nábytok a prenájom</li><li><strong>Chod úradu a mestská polícia</strong>: Pošta, kancelárske potreby, právne služby, stravné, autá a mestská polícia</li><li><strong>Nezaradené</strong>: Z predmetu faktúry nevieme určiť, za čo mesto platilo</li></ul>
+<p>Témy nie sú rovnaké ako na stránke o Trnave, preto ich medzi mestami neporovnávajte. Obrázok so 100 € prepočítava sumy tém na celé eurá. Dobropisy sú odpočítané. Prebiehajúci rok porovnávame s rovnakou časťou predchádzajúceho roka.</p>
+
+<h2 id="sukromie">Súkromie</h2>
+<p>Menujeme každého, kto má platné IČO: firmy, úrady, školy, združenia aj živnostníkov. Menujeme aj primátora v rokoch, keď bol vo funkcii. Ostatné fyzické osoby nemenujeme, hoci ich mená mesto zverejňuje.</p>
+<ul>
+  <li>Keď je zmluvnou stranou osoba bez platného IČO, zverejňujeme len typ, dátumy, sumu, pri faktúre tému a pri zmluve smer platby. Vynechávame meno, číslo, predmet aj odkaz na zdroj. Rovnako postupujeme, keď predmet hovorí o živote jedného človeka, napríklad o pracovnom spore, exekúcii, byte nájomcu alebo o dieťati v krízovom centre. Týka sa to 5 956 z 13 477 zmlúv a 3 320 objednávok a faktúr. Sumy sú preto úplné.</li>
+  <li>Z predmetu ostatných záznamov automaticky odstraňujeme mená osôb, kontakty a evidenčné čísla vozidiel. Skryjeme aj slovo s veľkým písmenom, ktoré nepoznáme, preto môže chýbať aj názov, ktorý nie je menom osoby. Automat môže niečo prehliadnuť.</li>
+  <li>Názvy ulíc rozpoznávame podľa údajov © <a href="https://www.openstreetmap.org/copyright">prispievateľov OpenStreetMap</a> (<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>).</li>
+  <li>Skrytie nie je úplná anonymizácia. Kto si stiahne údaje mesta, môže skrytý záznam nájsť podľa dátumu a sumy.</li>
+  <li>Adresy dodávateľov zo zdroja nepreberáme. Texty zmlúv nezverejňujeme.</li>
+  <li>Stránky dodávateľov a záznamov žiadajú vyhľadávače, aby ich nezaradili do výsledkov.</li>
+</ul>
+<h3>Vaše práva</h3>
+<p>Údaje o živnostníkoch a primátoroch spracúvame, aby verejnosť mohla kontrolovať, za čo mesto platí. Opierame sa o oprávnený záujem. Údaje pochádzajú z portálu mesta a zobrazujeme ich, kým stránka funguje. Môžete žiadať prístup k údajom o sebe, ich opravu alebo výmaz a môžete namietať proti zverejneniu. Napíšte na <a href="mailto:samosprava.data.opravy@gmail.com">samosprava.data.opravy@gmail.com</a> a uveďte odkaz. Odpovieme do jedného mesiaca. Sťažnosť môžete podať na <a href="https://dataprotection.gov.sk/">Úrad na ochranu osobných údajov</a>.</p>
+<p>Stránka nepoužíva cookies ani meranie návštevnosti. Beží na službe GitHub Pages, ktorá spracúva IP adresy návštevníkov.</p>
+
+<h2>Čo táto stránka nehovorí</h2>
+<p>Zobrazujeme údaje zo zdrojov a súčty z nich. Dodávateľov nehodnotíme a z údajov nevyplýva, že niekto porušil pravidlá. Zdroj aj automatické spracovanie môžu obsahovať chyby, preto si údaj pred použitím overte v pôvodnom zázname.</p>
+<h2>Našli ste chybu?</h2><p>Napíšte nám na <a href="mailto:samosprava.data.opravy@gmail.com">samosprava.data.opravy@gmail.com</a> a pridajte odkaz na záznam.</p>
+</article>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <b>Samospráva v dátach</b>
+  <p class="note">Toto nie je oficiálna stránka mesta a mesto ju neschválilo. Zdroj údajov: Mesto Bratislava - <a href="https://data.bratislava.sk/">https://data.bratislava.sk</a>, licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.sk">CC BY-NC 4.0</a>, len na nekomerčné použitie. Údaje sme upravili, postup opisuje <a href="../metodika/">metodika</a>. Mesto ich poskytuje bez záruky.</p>
+  <p>Našli ste chybu alebo tu nemá byť údaj o vás? Napíšte na <a href="mailto:samosprava.data.opravy@gmail.com">samosprava.data.opravy@gmail.com</a>. <a href="../metodika/#sukromie">Ako chránime súkromie</a></p>
+  <ul><li><a href="https://samosprava-v-datach.github.io/municipal-tracker/">Hlasovania v mestách a krajoch</a></li><li><a href="https://samosprava-v-datach.github.io/bratislava-byvanie/">Byty a obyvatelia Bratislavy</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-crzp/">Výdavky mesta Trnava</a></li><li><a href="https://samosprava-v-datach.github.io/trnava-byvanie/">Byty a obyvatelia Trnavy</a></li></ul>
+</div></footer>
+</body>
+</html>
