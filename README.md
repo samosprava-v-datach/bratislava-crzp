@@ -50,7 +50,7 @@ the list maintains bridges.
 
 ## Design
 
-`samosprava.css`, `theme.js`, `logo/` and `fonts/` in `src/bratislava/static/` are copies
+`samosprava.css`, `theme.js`, `report.js`, `logo/` and `fonts/` in `src/bratislava/static/` are copies
 from the shared `design` repository. Change them there and copy them here. `style.css` has
 only what this site adds.
 
