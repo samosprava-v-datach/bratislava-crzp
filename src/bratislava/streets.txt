@@ -1,0 +1,1003 @@
+# Names of streets, squares and quarters with more than one word. © OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Licence: ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+A. Gwerkovej
+Ahoj-Briežky
+Akad. mal. Jozefa Nagya
+Aladára Radnótiho
+Albertova lávka
+Albína Brunovského
+Alejové hony
+Am Bahndamm
+Americké námestie
+Andreja Hadíka
+Andreja Mráza
+Andreja Plávku
+Anjelské záhrady
+Antona Durvaya
+Antona Floreka
+Antona Moyša
+Art passage
+Augustína Murína
+Bajdelská zátoka
+Banďova lúka
+Bažatnická šírina
+Belasý vrch
+Biela hora
+Biela studnička
+Biely kríž
+Biskupická pieščina
+Biskupická zátoka
+Biskupické luhy
+Blatné lúky
+Bližšie Zamajerské
+Blumental pasáž
+Blízke jelšiny
+Blízke topoliny
+Blížne Zamajerské
+Borisa Nemcova
+Bočná cesta
+Boženy Němcovej
+Bratislava-Devínska Nová Ves
+Bratislava-Dúbravka
+Bratislava-Jarovce
+Bratislava-Karlova Ves
+Bratislava-Lamač
+Bratislava-Petržalka
+Bratislava-Podunajské Biskupice
+Bratislava-Rača
+Bratislava-Rusovce
+Bratislava-Ružinov
+Bratislava-Staré Mesto
+Bratislava-Vajnory
+Bratislava-Vrakuňa
+Bratislava-Čunovo
+Bratislavská hora
+Bratislavská pasáž
+Bratislavský downtown
+Bratislavský kraj
+Burianova jama
+Bystrické sady
+Bývalé kúpalisko Vydrica
+Campus Galvaniho
+Caplárova Past
+Central passage
+Centrálna hviezdica
+Cerová draha
+Cerová studnička
+Cerové dreviská
+Cesta mládeže
+Cesta na Gajc
+Cesta na Kamzík
+Cesta na Klanec
+Cesta na Kopáč
+Cesta na Senec
+Cesta na Červený most
+Cesta pri Biskupickom ramene
+Cezpoľné oráčiny
+Chatová osada
+Chodník Eduarda Gregora
+Cigánska dolina
+City Gate Passage
+Cvičná lúka
+Cyklomost slobody
+Daliborovo námestie
+Danky Košanovej
+Daxnerovo námestie
+Delená cesta
+Depo Krasňany
+Detské ihrisko Osadná
+Deväť pokosov
+Devínska Nová Ves
+Devínska cesta
+Diaľne jelšiny
+Diaľne topoliny
+Dievčí hrádok
+Dlhá Jama
+Dlhá siaha
+Dlhé diely
+Dlhé diely I
+Dlhé diely II
+Dlhé diely III
+Dlhé oráčiny
+Dlhé pole
+Dlhé polia
+Dlhé role a Kulháň
+Dlhý diel
+Dlhý vrch
+Dobytčia plytčina
+Doktorov jarok
+Dolnozemská cesta
+Dolná Micherovka
+Dolná sihoť
+Dolné Dlhé
+Dolné Gronáre
+Dolné Juráčky
+Dolné Prostredné pole
+Dolné Senokosy
+Dolné Tesariská
+Dolné Zamajerské
+Dolné hony
+Dolné kostolné polia
+Dolné pole
+Dolný hon
+Dominika Tatarku
+Domové role
+Dostojevského rad
+Dr. Vladimíra Clementisa
+Drienkový les
+Drotárska cesta
+Druhy diel
+Druhý diel
+Dulovo námestie
+Dunajská štvrť
+Dunajské ostrovy
+Dvory I
+Dvory II
+Dvory III
+Dvory IV
+Dvory V
+Dvory VI
+Dvořákovo nábrežie
+Dúbravská cesta
+Eduarda Wenzla
+Eleonórin dvor
+Evanjelická štvrť
+F. Kostku
+Fafrunský ostrov
+Fajnorovo nábrežie
+Farská lúka
+Farský park
+Farársky les
+Ferencova draha
+Fialkové údolie
+Filiálne nádražie
+Flančendorfské pole
+Floriánske námestie
+Foxova búda
+Francúzskych partizánov
+Františka Kubu
+Františka Oswalda
+Františka Schmuckera
+Františkov dvor
+Františkov majer
+Františkánska záhrada
+Františkánske námestie
+Fraňa Kráľa
+Gajcká pieščina
+Gajcký les
+Garáž Opera
+Gaštanový hájik
+Gen. mjr. Antona Petráka
+Generála Goliana
+Generála Viesta
+Grand Bazár
+Grasalkovičova záhrada
+Grófska niva
+Gustáva Mallého
+Hadia cesta
+Hany Meličkovej
+Hany Ponickej
+Havlové luky
+Historické jadro
+Hlavné námestie
+Hlboká cesta
+Hlboká draha
+Hlboká dráha
+Hlboký jarok
+Hložina - Bukovina
+Hodžovo námestie
+Hoffierske lúky
+Hofierske diely
+Holý vrch
+Horná Micherovka
+Horná Sihoť
+Horná Vančurova
+Horná lúka
+Horná sihoť
+Horná tabuľa
+Horné Dlhé
+Horné Senokosy
+Horné diely
+Horné kostolné polia
+Horné podlesné
+Horné pole
+Horné Šajby
+Horné Židiny
+Horný hon
+Horáreň Pekná cesta
+Hrabový chodník
+Hradná cesta
+Hradné vŕšky
+Hradné údolie
+Hrubé diely
+Hrubé lúky
+Hruškový sad
+Hrôzostrašný chodníček
+Humenské námestie
+Hurbanovo námestie
+Hviezdoslavovo námestie
+Imricha Karvaša
+Ivana Bukovčana
+Ivana Horvátha
+Ivana Kadlečíka
+Ivanská cesta
+J. Valašťana Dolinského
+Jabloňový sad
+Jakubovo námestie
+Janka Alexyho
+Janka Kráľa
+Jantárová cesta
+Janíkov dvor
+Janíkovské pole
+Janíkovské role
+Janíkové role
+Jaskový rad
+Jazvečí vrch
+Jegenešské pole
+Jelení háj
+Jezuitské lesy
+Josepha Poppera
+Jozefa Cígera Hronského
+Jozefa Kronera
+Jozefa Mikisitsa
+Jozefa Vachovského
+Jura Hronca
+Jurajov dvor
+Jurigovo námestie
+Južné Mesto - Zóna "A"
+Južné Mesto - Zóna "B"
+Južné Mesto - Zóna "C"
+Jána Dekana
+Jána Holíka
+Jána Jonáša
+Jána Lajčiaka
+Jána Langoša
+Jána Poničana
+Jána Raka
+Jána Smreka
+Jána Stanislava
+Jánske hony
+K Horanskej studni
+K Horánskej studni
+K lomu
+K pasienkom
+K zlatému rohu
+K Železnej studienke
+Kamenné námestie
+Kamenné sady
+Kamenný les
+Kamenný most v bažantnici
+Kamzík-les
+Kamzíkov vrch
+Kapitulské pole
+Kapitulský dvor
+Karlova Ves
+Karloveské rameno
+Karlovoveské rameno
+Karola Adlera
+Karpatské námestie
+Kataríny Brúderovej
+Kaťušina lúka
+Kežmarské námestie
+Klingerka park
+Klingerova kolónia
+Kmeťovo námestie
+Knižkova dolina
+Kollárovo námestie
+Kolárske jarky
+Komenského námestie
+Komorský most
+Komárovské prielohy
+Kopáčsky laz
+Kozia cesta
+Kozia hora
+Kozie rebrá
+Kpt. Jána Rašu
+Krajinská cesta
+Kramerov lom
+Kramársky les
+Krasouvskeho ulica
+Kravský pozemok
+Kristy Bendovej
+Krivé Jarky Trail
+Krivé Kolísky
+Krivé jarky
+Križovatka Jozefa Čabelku
+Krupova lúka
+Krásna Ves
+Krásna hôrka
+Krátky diel
+Kráľova hora
+Kráľovské údolie
+Kukorelliho park
+Kučerova jama
+Kvapkavá studnička
+Kĺzanské údolie
+Kňazove dreviská
+Lackova dráha
+Ladislava Batthyányho
+Ladislava Dérera
+Ladislava Sáru
+Ladislava Šefca
+Lamačská cesta
+Laura majer
+Laurincova dráha
+Laurovské polia
+Laury Henckelovej
+Leopolda Jablonku
+Leopoldov majer
+Les pri moste
+Lesná lúka
+Lesné diely
+Lesný diel
+Lesný hon
+Lesopark Vrakuňa
+Lido-Elýzium
+Lieskovská cesta
+Liga pasáž
+Lippayova záhrada
+Líščia stráň
+Líščie diery
+Líščie nivy
+Líščie údolie
+Líščí vrch
+Lúky I
+Lúky II
+Lúky III
+Lúky IV
+Lúky IX
+Lúky V
+Lúky VI
+Lúky VII
+Lúky VII-IX
+Lúky VIII
+Lúčna zem
+M. Curie Sklodowskej
+M. Schneidra Trnavského
+Machové skaly
+Malokarpatské námestie
+Malá Baňa
+Malá Bukva
+Malá Osada
+Malé Barany
+Malé diely
+Malé oráčiny
+Malé pálenisko
+Malé pálenisko I
+Malé pálenisko III
+Malé pálenisko IV
+Malý Slavín
+Malý Varan
+Malý kút
+Malý parčík
+Malý trh
+Marcheggský most
+Marchfeld Schnellstraße
+Mariána Kochanského
+Markova Bukva
+Martina Granca
+Maríny Paulínyovej
+Masarykova kolónia
+Mateja Bela
+Mateja Encingera
+Maximiliána Hella
+Mačacie nivy
+Mačacie údolie
+Medická záhrada
+Medzi jarkami
+Medzi Šmachmi
+Mestská hora
+Mestský ovocný sad Petržalka - Dvory
+Michala Bučiča
+Michala Greguša
+Michalský chodník
+Micherov les
+Micherov majer
+Mierová búda
+Mierová kolónia
+Mikina dráha
+Milana Kolibiara
+Milana Marečka
+Milana Pišúta
+Milana Šimečku
+Mlynská dolina
+Mlynské luhy
+Mlynské nivy
+Modrý chodník
+Mokrohájska cesta
+Mokrá jama
+Mokráň záhon
+Most Apollo
+Most Lanfranconi
+Most SNP
+Mrázova kolónia
+Muchovo námestie
+Murmannova výšina
+Mánesovo námestie
+Na Ahoji
+Na Baránku
+Na Brestovke
+Na Brezinách
+Na Briežkoch
+Na Grbe
+Na Grunte
+Na Hliníku
+Na Holom vrchu
+Na Hrebienku
+Na Kalvárii
+Na Kampárke
+Na Koziarke
+Na Krčoch
+Na Pažiti
+Na Revíne
+Na Riviére
+Na Roličkách
+Na Sitine
+Na Slanci
+Na Slavíne
+Na Vlkovkách
+Na Vtáčniku
+Na Válku
+Na Zlatej nohe
+Na barine
+Na doline
+Na hriadkach
+Na hrádzi
+Na jarku
+Na kaštieli
+Na kopci
+Na križovatkách
+Na lánoch
+Na medzi
+Na mýte
+Na pasekách
+Na paši
+Na pieskoch
+Na piesku
+Na pántoch
+Na rozhliadke
+Na sečiach
+Na sičiach
+Na skale
+Na spojke
+Na stráni
+Na sútoku
+Na varte
+Na vrátkach
+Na vyhliadke
+Na výslní
+Na vŕšku
+Na úvrati
+Na Štyridsiatku
+Na širokej celine
+Nad Dunajom
+Nad Fajdlbergom
+Nad Flekom
+Nad Gronárom
+Nad Holým vrchom
+Nad Lichtkami
+Nad Sihoťou
+Nad Vydricou
+Nad Válkom
+Nad jazierkom
+Nad kúriou
+Nad lomom
+Nad lúčkami
+Nad mlynmi
+Nad ostrovom
+Nad záhradami
+Nad Šúrom
+Napoleonov vŕšok
+Nemecká dolina
+Nemecká kolónia
+Nižné Kostolné
+Nobelovo námestie
+Nová Bellova
+Nová Koziarka
+Nová Manina
+Nová Rača
+Nová Rožňavská
+Nová Vrakuňa
+Novákov les
+Nové Biskupice
+Nové Košariská
+Nové Mesto
+Nové Ovsište
+Nové diely
+Nové pole
+Nové prístavište
+Nové pálenisko
+Nové sady
+Nové záhrady
+Nové záhrady I
+Nové záhrady II
+Nové záhrady III
+Nové záhrady IV
+Nové záhrady V
+Nové záhrady VI
+Nové záhrady VII
+Nové Šuty
+Nový diel
+Nový ostrov
+Nový svet
+Nový záhon
+Nábrežie Milana Rastislava Štefánika
+Nábrežie arm. gen. Ludvíka Svobodu
+Nábrežie Ľubomíra Kadnára
+Nábrežný vrch
+Nádvorie Starej radnice
+Námestie Alexandra Dubčeka
+Námestie Andreja Hlinku
+Námestie Biely kríž
+Námestie Eugena Suchoňa
+Námestie F. X. Messerschmidta
+Námestie Franza Liszta
+Námestie Jána Kostru
+Námestie Jána Pavla II.
+Námestie Karola Vaculíka
+Námestie Martina Benku
+Námestie Mateja Korvína
+Námestie Nežnej revolúcie
+Námestie SNP
+Námestie T. G. Masaryka
+Námestie Titusa Zemana
+Námestie generála Viesta
+Námestie hraničiarov
+Námestie pri sýpke
+Námestie pri zimnom štadióne
+Námestie republiky
+Námestie rodiny
+Námestie slobody
+Námestie sv. Cyrila a Metoda
+Námestie sv. Floriána
+Námestie sv. Petra a Pavla
+Námestie svätého Františka
+Námestie Ľudovíta Štúra
+Obecná plytčina
+Oblasť Bôrik
+Oblasť Drotárska cesta
+Oblasť Dunajská
+Oblasť Obchodná
+Oblasť Partizánska
+Oblasť Patrónka
+Oblasť Slavín
+Oblasť Žilinská
+Od Dlhých
+Odborárske námestie
+Oeserov rad
+Okrúhla vrbina
+Olympijské námestie
+Olšový jarok
+Ondreja Štefanka
+Orechová cesta
+Orechový rad
+Ostružinový chodník
+Ota Holúska
+Ovsištská kosa
+Ovsištské lúky
+Ovsištské námestie
+Oáza Podháj
+PANORAMA PARK
+Padlých hrdinov
+Pallehnerova kolónia
+Panský diel
+Panský les
+Panónska cesta
+Papánkovo námestie
+Park Alfréda Wetzlera
+Park Andreja Hlinku
+Park Antona Srholca
+Park Belopotockého
+Park Družby
+Park Ferdiša Jurigu
+Park Filiálka
+Park Gaštanica
+Park Gábora Barossa
+Park Jama
+Park Josepha Poppera v Slnečniciach
+Park Jozefa Halásza
+Park Jozefa Miloslava Hurbana
+Park Jozefa Murgaša
+Park Kaskády
+Park Kríková
+Park Kôstková
+Park Luboša Janegu
+Park Mierová kolónia
+Park Márie Ďuríčkovej
+Park Nobelova
+Park Pod lipami
+Park Potočná
+Park Račianske mýto
+Park SNP
+Park Strelkova
+Park Suchá Vydrica
+Park Svoradova
+Park Uzbecká
+Park Wenzlových
+Park na Bratislavskej ulici
+Park na Jakubovom námestí
+Park na Kmeťovom námestí
+Park na Kollárovom námestí
+Park na Legionárskej ulici - Čerešňový sad
+Park na Námestí slobody
+Park na Záhrebskej
+Park obetí Hraničiarov
+Park Ľudové námestie
+Park Škarniclova
+Partizánska lúka
+Parčík pri Avione
+Passage Gorkého
+Passage Old City
+Pastiersky roh
+Pasáž Elektro
+Pasáž Luxor
+Pasáž Miletičova
+Pasáž Rybárska brána
+Pasáž Zlatý jeleň
+Pave Vukoviča
+Pavla Blaha
+Pavla Horova
+Pekná cesta
+Pekná vyhliadka
+Petara Pasicha
+Petra Legnera
+Petržalské korzo
+Pečniansky les
+Pešia zóna
+Pieskový hon
+Pisárova dolina
+Pivná fľaša
+Plk. Prvoniča
+Pod Bôrikom
+Pod Glavicou
+Pod Klepáčom
+Pod Kobylou
+Pod Krásnou hôrkou
+Pod Lipovým
+Pod Malou studničkou
+Pod Mníšskou horou
+Pod Paračkou
+Pod Rakytami
+Pod Rovnicami
+Pod Strážami
+Pod Vachmajstrom
+Pod Vajspetrom
+Pod Vinohrady
+Pod Vtáčnikom
+Pod Válkom
+Pod Zemným vrchom
+Pod Zečákom
+Pod agátmi
+Pod brehmi
+Pod dedinou
+Pod gaštanmi
+Pod hájom
+Pod kamenom
+Pod kameňolomom
+Pod kameňom
+Pod kopčekmi
+Pod krížom
+Pod lesom
+Pod lipami
+Pod násypom
+Pod skalou
+Pod vinicami
+Pod záhradami
+Podchod pamäti
+Podhorského chodník
+Podunajské Biskupice
+Podunajské Biskupice - Dolné hony
+Pohraničiarska signálka
+Posekaný háj
+Poľný mlyn
+Poľovnícka lúka
+Pred hrádzou
+Pri Bielej studničke
+Pri Bielom Kríži
+Pri Bielom kríži
+Pri Dynamitke
+Pri Habánskom mlyne
+Pri Hrubej a Malej studničke
+Pri Hrubej lúke
+Pri Kopáči
+Pri Pastierni
+Pri Rochu
+Pri Rusovskom ramene
+Pri Seči
+Pri Suchom mlyne
+Pri Valašskom jazere
+Pri Vysáku
+Pri Vápenickom potoku
+Pri Zabitom
+Pri chotári
+Pri dolnej hradskej
+Pri dube
+Pri dvore
+Pri gaštanovej aleji
+Pri hornej hradskej
+Pri hradnej studni
+Pri hrádzi
+Pri kolíske
+Pri kríži
+Pri lesostepi
+Pri letisku
+Pri majeri
+Pri mlyne
+Pri nadjazde
+Pri obrázku
+Pri parku
+Pri pasienku
+Pri pekárni
+Pri pieskovom hone
+Pri pomníku
+Pri potoku
+Pri rybníku
+Pri smaltovni
+Pri starej prachárni
+Pri starom letisku
+Pri starom mýte
+Pri strelnici
+Pri struhe
+Pri studničkách
+Pri tehelni
+Pri trati
+Pri troch duboch
+Pri vinohradoch
+Pri vodnej veži
+Pri vojenskom cintoríne
+Pri zvonici
+Pri Červenej ceste
+Pri Čiernom lese
+Pri červenom kríži
+Pri Šajbách
+Pri šanci
+Pri širokej celine
+Pri štadióne
+Pri žltej seči
+Pri žrebčíne
+Priama cesta
+Pribinova-zimný prístav
+Prievozský zámocký park
+Primaciálne námestie
+Prokopa Veľkého
+Prostredné lúky
+Prostredné pole
+Prostredný vŕšok
+Protinapoleónsky val
+Prvé vŕšky
+Prvý diel
+Prístavný most
+Prístavný špic
+Psie skaly
+Pustý Ligisland
+Pustý kostolík
+Päťsto bytov
+Písaný kameň
+Radničné námestie
+Radoslava Hošeka
+Rakúsko-pruské námestie
+Rapošov park
+Račianske mýto
+Rehákov kút
+Royko pasáž
+Rudnayovo námestie
+Rudolfa Mocka
+Rusovská cesta
+Rusovský park
+Rusovský volský nános
+Ružová dolina
+Rybné námestie
+Rybárska brána
+Rázusovo nábrežie
+Rímsky parčík
+Rösslerov les
+Sad Janka Kráľa
+Schody pri Starej Vodárni
+Schody rabína Armína Friedera
+Severná tangenta
+Sikelský vrch
+Skalická cesta
+Sky Park
+Slivkový sad
+Slovanské nábrežie
+Slovenská kolónia
+Slávičie údolie
+Soferove schody
+Sokolská lúka
+Somársky vrch
+Spodné Šajby
+Spoločný pasienok
+Sporná pieščina
+Sporná vrbina
+Spätná cesta
+Staroturský chodník
+Stará Devínska
+Stará Dúbravka
+Stará Ivanská cesta
+Stará Klenová
+Stará Petržalka
+Stará Prievozská
+Stará Rača
+Stará Stupavská
+Stará Vajnorská
+Stará Vrakuňa
+Stará mláka
+Stará vinárska
+Stará Černicová
+Staré Biskupice
+Staré Grunty
+Staré Mesto
+Staré Ovsište
+Staré Pálenisko
+Staré Záhrady
+Staré ihrisko
+Staré rúbanisko
+Staré záhrady
+Starý Lamač
+Starý Ružinov
+Starý háj
+Starý most
+Steinov dvor
+Stepná cesta
+Strapatá lipa
+Strasnerova dráha
+Stredné Dlhé
+Stredné oráčiny
+Stredné piesky
+Stredný hon
+Strmá cesta
+Strmé sady
+Strmý bok
+Strmý vŕšok
+Studený Dolec
+Suchá hora
+Suché lúky
+Suché mýto
+Sv. Vincenta
+Svätojánske hony
+Svätá hora
+Svätá studňa
+Svätého Pia X.
+Svätého Urbana
+Syslie role
+Tavaríkova osada
+Technické sklo
+Tehelné pole
+Tehelný hon
+Tmavé jarky
+Tomislava P. Kolakoviča
+Tomášova studňa
+Topoľová Jama
+Tretí diel
+Tri duby
+Tri hony
+Tri rady
+Tri studne
+Tri vakle
+Trnavská cesta
+Trnavské mýto
+Trojičné námestie
+Tunel Karpaty
+Tunel Sitina
+Tyršovo nábrežie
+U Krištofka
+U Krištofíka
+U Slivu
+Urbársky les
+V hrabinách
+V záhradách
+Vajanského nábrežie
+Valentína Matrku
+Veľká Baňa
+Veľká Bukva
+Veľká Lénia
+Veľká lúka
+Veľké záhrady
+Veľké Štepnice
+Veľký Varan
+Veľký diel
+Viedenská cesta
+Viktora Tegelhoffa
+Vincenta Hložníka
+Vladimíra Jukla
+Vlastenecké námestie
+Vlkovka a pod Ravnicou
+Vlčie hrdlo
+Vlčí klin
+Vlčí vrch
+Vnútorné mesto
+Vnútroblok Poľská - Justičná ul.
+Vodný vrch
+Vodárenský park
+Vojenský dvor
+Vojtecha Ondroucha
+Volská pieščina
+Volské nivy
+Volský brod
+Vrakunská cesta
+Vrakunská promenáda
+Vrakuňa - Dolné hony
+Vrchné Juráčky
+Vtáčie údolie
+Vtáčiková cesta
+Vyhnianska cesta
+Za Bažantnicou
+Za Krpášom
+Za Mokráňom
+Za blatom
+Za bránou
+Za cestou
+Za farou
+Za hrádzou
+Za humnami
+Za kasárňou
+Za mlynom
+Za mlákou
+Za silnicou
+Za sokolovňou
+Za stanicou
+Za tehelňou
+Zadné lúky
+Zadunajská cesta
+Zajačí skok
+Zakázaný les
+Zdenky Schelingovej
+Zelená hora
+Zelená strecha
+Zelené terasy
+Zelený bok
+Zemný vrch
+Zichyho tably
+Zičiho tably
+Zlatá hora
+Zlatá líška
+Zlatá noha
+Zlaté piesky
+Zlaté schody
+Zlatý roh
+Zrkadlový háj
+Zuzany Chalupovej
+Záhorská Bystrica
+Zákostolské lúky
+Zámocké schody
+Západný rad
+Zátoka Marína
+Závodu Matador
+Zóna A
+Zóna B
+Zóna C
+Zóna D
+Zóna E
+Ágosta Sőtéra
+Čerešňový sad
+Červená búda
+Červená cesta
+Červený kríž
+Červený most
+Československých parašutistov
+Československých tankistov
+Čeľské pasienky
+Čierna barina
+Čierny chodník
+Čierny les
+Čierny vrch
+Ľuda Zúbka
+Ľudmily Kraskovskej
+Ľudová štvrť
+Ľudové námestie
+Ľudovíta Fullu
+Šafárikovo námestie
+Škovránčie pole
+Špitálsky les
+Šprinclov majer
+Šrobárovo námestie
+Štefana Králika
+Štefana Majera
+Štefana Rosívala
+Štvrtý diel
+Štúrova kolónia
+Švédske domky
+Šándorove schody
+Žabí majer
+Žaluďový les
+Železná studnička
+Župné Námestie

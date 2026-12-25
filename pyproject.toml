@@ -1,0 +1,27 @@
+[project]
+name = "bratislava"
+version = "0.1.0"
+description = "Search the City of Bratislava's contracts, orders and invoices"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1",
+    "httpx>=0.27",
+    "jinja2>=3.1",
+]
+
+[project.scripts]
+bratislava-import = "bratislava.importer:main"
+bratislava-site = "bratislava.site:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bratislava"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
