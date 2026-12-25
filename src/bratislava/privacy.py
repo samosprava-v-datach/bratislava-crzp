@@ -279,10 +279,32 @@ def _scrub(text: str, known: set[frozenset[str]], party: str, unknown: Counter |
     return outer[0] + _LETTERS.sub(check, text).strip() + outer[1]
 
 
+def review_code(kind: str, id: str, text: str) -> str:
+    """Names one published text. When the text changes, it needs a new decision."""
+    return hashlib.sha256(f"{kind}/{id}/{text}".encode()).hexdigest()[:12]
+
+
+def decisions(root: Path) -> dict[str, str] | None:
+    """{code: "publish" or "withhold"} from `reviewed.txt` in the data folder, None without the file."""
+    path = root / "reviewed.txt"
+    return dict(line.split() for line in _private_lines(path)) if path.exists() else None
+
+
+def _is_held(kind: str, row: dict, text: str, party: str, decided: dict[str, str] | None, held: list[str]) -> bool:
+    """A hidden word means that the number of the record may lead to a person, so somebody has to look first."""
+    if decided is None:
+        return False
+    code = review_code(kind, row["id"], text)
+    if code not in decided and REDACTED in text:
+        held.append("\t".join([code, f"{kind} {row['id']}", party, text, row["subject"]]))
+    return decided.get(code, "withhold" if REDACTED in text else "publish") == "withhold"
+
+
 def protect(contracts: list[dict], orders: list[dict], invoices: list[dict], companies: dict[str, dict],
             hidden: set[str], secret: bytes, unknown: Counter,
-            override: dict[tuple[str, str], set[str]] | None = None) -> None:
-    """Hide persons in place."""
+            override: dict[tuple[str, str], set[str]] | None = None,
+            decided: dict[str, str] | None = None) -> list[str]:
+    """Hide persons in place. Returns the records that wait for a decision."""
     def members(row: dict) -> list[Party]:
         return row["parties"] if "parties" in row else [row["party"]]
 
@@ -290,7 +312,7 @@ def protect(contracts: list[dict], orders: list[dict], invoices: list[dict], com
     names = [p.name for _, row in everything for p in members(row) if not may_be_named(p, hidden)]
     names += [name for row in contracts for name in row["private_names"]]
     known = pairs(names)
-    override = override or {}
+    override, held = override or {}, []
     # A name can be written in lower case too. A rare lower-case word that is unknown as a capitalised one is hidden.
     seen, capitals = Counter(), set()
     for _, row in everything:
@@ -309,9 +331,12 @@ def protect(contracts: list[dict], orders: list[dict], invoices: list[dict], com
         text = scrub(text, known, party, unknown, words or set())
         text = _LETTERS.sub(lambda m: "\0" if m[0].islower() and fold(m[0]) in rare else m[0], text.replace(REDACTED, "\0"))
         text = _REPEATED.sub(REDACTED, text.replace("\0", REDACTED))
+        for n, name in enumerate(mayor):
+            text = text.replace(chr(0xE000 + n), name)
         if (any(p.is_private for p in safe) or row.get("private_names") or not safe or words == set()
                 or _ONE_PERSON.search(fold(row["subject"]))
-                or REDACTED in text and _NOT_EVEN_NUMBER.search(fold(f"{row['subject']} {party}"))):
+                or REDACTED in text and _NOT_EVEN_NUMBER.search(fold(f"{row['subject']} {party}"))
+                or _is_held(kind, row, text, party, decided, held)):
             token = hmac.new(secret, f"{kind}/{row['id']}".encode(), hashlib.sha256).hexdigest()[:12]
             row |= {"id": f"s-{token}", "number": "", "subject": WITHHELD}
             if kind == "zmluva":
@@ -319,10 +344,9 @@ def protect(contracts: list[dict], orders: list[dict], invoices: list[dict], com
             if not any(p.is_private for p in safe):
                 safe = [Party(None, "", True)]
         else:
-            for n, name in enumerate(mayor):
-                text = text.replace(chr(0xE000 + n), name)
             row["subject"] = text
         if kind == "zmluva":
             row["parties"] = list(dict.fromkeys(safe))
         else:
             row["party"] = safe[0]
+    return held

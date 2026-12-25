@@ -15,4 +15,7 @@ state.json
 blocked.txt
 hide.txt
 unknown-words.txt
+held.txt
+review.txt
+reviewed.txt
 review-findings.json
