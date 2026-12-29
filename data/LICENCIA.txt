@@ -1,0 +1,5 @@
+Zdroj údajov: Mesto Bratislava - https://data.bratislava.sk
+Licencia CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/
+Len na nekomerčné použitie. Údaje sú upravené, postup:
+https://samosprava-v-datach.github.io/bratislava-crzp/metodika/
+Poskytujú sa bez záruky.
